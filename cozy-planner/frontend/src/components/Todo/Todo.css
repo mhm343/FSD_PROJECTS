@@ -1,0 +1,21 @@
+.todoPage{max-width:900px;margin:0 auto;}
+.todoHeader h2{margin:0 0 12px;color:#6f4e37;}
+.todoAddRow{display:flex;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap;}
+.todoInput{flex:1;min-width:220px;padding:10px 12px;border:1px solid #ddd;border-radius:12px;}
+.todoButton{padding:10px 14px;border:none;border-radius:12px;background:#ff7aa2;color:#fff;font-weight:600;cursor:pointer;}
+.todoButton:disabled{opacity:.6;cursor:not-allowed;}
+.todoButtonSmall{padding:8px 10px;font-size:13px;}
+.todoButtonGhost{background:transparent;color:#6f4e37;border:1px solid #e7c2cf;}
+.todoError{background:#ffe9ee;color:#8a1f2f;border:1px solid #ffd0da;padding:10px 12px;border-radius:12px;margin-bottom:12px;}
+.todoLoading{opacity:.7;margin:12px 0;}
+.todoEmpty{opacity:.7;padding:18px 0;}
+.todoList{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;}
+.todoItem{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;border:1px solid #eee;border-radius:16px;background:#fff;}
+.todoEditInput{width:100%;padding:8px 10px;border:1px solid #ddd;border-radius:10px;}
+.todoText{font-weight:600;}
+.todoItemActions{display:flex;gap:8px;}
+@media (max-width: 520px){
+  .todoItem{flex-direction:column;align-items:flex-start;}
+  .todoItemActions{width:100%;}
+}
+

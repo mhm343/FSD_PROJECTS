@@ -1,0 +1,7 @@
+.appRoot{display:flex;min-height:100vh;}
+.sidebarSlot{width:260px;flex:0 0 260px;}
+.contentSlot{flex:1;min-width:0;}
+@media (max-width:760px){
+  .sidebarSlot{display:none;}
+}
+

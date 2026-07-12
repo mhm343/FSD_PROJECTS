@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #FFF8F5;
+}
+
+.app {
+  display: flex;
+}
+
+.main-content {
+  margin-left: 260px;
+  padding: 40px;
+  width: 100%;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.todo-card,
+.progress-card,
+.timer-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.todo-card {
+  margin-top: 30px;
+}
+
+.todo-card ul {
+  margin-top: 20px;
+}
+
+.todo-card li {
+  margin: 12px 0;
+}
+
+.progress-card {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.progress-card h1 {
+  font-size: 55px;
+  color: #ff8ba7;
+}
+
+.timer-card {
+  text-align: center;
+}
+
+.timer-card h1 {
+  font-size: 45px;
+  margin: 20px 0;
+}
+
+.timer-card button {
+  padding: 12px 30px;
+  background: #ff8ba7;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .main-content {
+    margin-left: 0;
+  }
+  .sidebar {
+    display: none;
+  }
+}
+
+/* Auth Page Styles */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFF8F5 0%, #FFE8EF 100%);
+}
+
+.auth-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.auth-card h1 {
+  color: #6f4e37;
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.auth-card .subtitle {
+  color: #999;
+  margin-bottom: 30px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 10px 0;
+  border: 1px solid #e0d6d2;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.auth-card input:focus {
+  border-color: #ff8ba7;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  margin: 16px 0 12px;
+  background: #ff8ba7;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.auth-card button:hover {
+  background: #ff6f8f;
+}
+
+.auth-card .toggle-link {
+  color: #ff8ba7;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth-card .toggle-link:hover {
+  text-decoration: underline;
+}
+
+.auth-card .error {
+  color: #d32f2f;
+  background: #ffebee;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}

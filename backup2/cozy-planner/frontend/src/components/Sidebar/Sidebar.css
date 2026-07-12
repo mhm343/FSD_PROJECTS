@@ -1,0 +1,37 @@
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#fff;
+    position:fixed;
+    left:0;
+    top:0;
+    padding:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.sidebar h2{
+    margin-bottom:40px;
+    color:#6f4e37;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:14px;
+    margin:12px 0;
+    border-radius:12px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    background:#ffe8ef;
+}
+
+.sidebar li.active{
+    background:#ff8ba7;
+    color:white;
+    font-weight:600;
+}
